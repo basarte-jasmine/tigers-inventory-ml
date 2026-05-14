@@ -1,0 +1,8 @@
+# Python stuff
+__pycache__/
+
+# Machine Learning Outputs
+outputs/
+*.joblib
+model_metrics.csv
+classification_report.txt
